@@ -1,0 +1,24 @@
+{
+  "name": "speechineer-formcycle",
+  "version": "0.1.0",
+  "description": "Adapter, der formcycle-Formulare per Sprache mit Speechineer befüllt",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --format=esm --minify --outfile=dist/speechineer-formcycle.js",
+    "dev": "esbuild src/index.ts --bundle --format=esm --outfile=dist/speechineer-formcycle.js --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@speechineer/js": "^0.9.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.2.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
